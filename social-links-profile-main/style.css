@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Familjen+Grotesk,wght@0,400..600;1,400..700&display=swap");
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+body {
+  font-family: "Familjen  Grotesk", sans-serif;
+  background: hsl(0, 0%, 12%);
+  color: #fff;
+  line-height: 2em;
+  margin: 0;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+h4 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color:  hsl(0, 0%, 100%);
+  text-align: center;
+}
+
+.highlight {
+    text-align: center;
+}
+
+h2 {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: hsl(75, 94%, 57%);
+  text-align: center;
+}
+
+/* Hide mobile main menu */
+.mobile-only {
+  display: none;
+}
+
+.container {
+    margin: 0 auto;
+    width: 400px;
+}
+
+.box{
+    background-color: hsl(0, 0%, 20%);
+    padding: 1px;
+    color: #fff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Mobile menu */
+.mobile-main-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 375px;
+  height: 100%;
+  background-color: hsl(0, 0%, 8%);
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(100%);
+  transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
